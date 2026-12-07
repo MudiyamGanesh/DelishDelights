@@ -16,40 +16,30 @@
       <a href="index.html">Delish<span>Delights</span></a>
     </div>
     <div class="wrapper">
-      <form action="">
+      <form id="registerForm">
         <h1>Register</h1>
         <div class="input-box">
-          <input type="text" placeholder="Full Name" required />
+          <input type="text" name="fullName" placeholder="Full Name" required />
         </div>
         <div class="input-box">
-          <input type="text" placeholder="User Name" required />
+          <input type="text" name="username" placeholder="User Name" required />
           <i class="bx bxs-user"></i>
         </div>
         <div class="input-box">
-          <input type="tel" placeholder="Mobile Number" required />
+          <input type="tel" name="mobile" placeholder="Mobile Number" required />
         </div>
         <div class="input-box">
-            <input type="text" placeholder="Email" required>
-            <i class="Email"></i>
-
+          <input type="email" name="email" placeholder="Email" required />
         </div>
         <div class="input-box">
-            <input type="password" placeholder="Enter password" id="password" required>
-            <i class="bx bx-hide"  id="icon" onclick="clickon()"></i>
+          <input type="password" name="password" placeholder="Enter password" id="password" required />
+          <i class="bx bx-hide" id="icon" onclick="clickon()"></i>
         </div>
-          <div class="remember-forgot">
-            <label><input type="checkbox" />Remember me</label>
-          </div>
-          <button type="submit" class="btn">Register </button>
-          <div class="register-link">
-            <p>
-              I agree to terms & conditions
-              <a href="#"> Terms & conditions</a>
-            </p>
-          </div>
-        </div>
+        <button type="submit" class="btn">Register</button>
       </form>
-    </div>
+    </div>     
+    <script src="js/config.js"></script>
+    <script src="js/register.js"></script>   
     <script src="js/login.js"></script>
   </body>
 </html>

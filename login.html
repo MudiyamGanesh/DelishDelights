@@ -13,30 +13,20 @@
       <a href="index.html">Delish<span>Delights</span></a>
     </div>
     <div class="wrapper">
-      <form action="">
+      <form id="loginForm">
         <h1>Login</h1>
         <div class="input-box">
-          <input type="text" placeholder="username" required />
+          <input type="text" name="username" placeholder="Username" required />
           <i class="bx bxs-user"></i>
         </div>
         <div class="input-box">
-          <input type="password" placeholder="password" id="password" required />
-          <i class="bx bx-hide" id="icon" onclick="clickon()" ></i>
+          <input type="password" name="password" placeholder="Password" id="password" required />
+          <i class="bx bx-hide" id="icon" onclick="clickon()"></i>
         </div>
-          <div class="remember-forgot">
-            <label><input type="checkbox"/>Remember me</label>
-            <a href="#">Forgot password?</a>
-          </div>
-          <button type="submit" class="btn">Login</button>
-          <div class="register-link">
-            <p>
-              Don't have an account?
-              <a href="register.html"> Register</a>
-            </p>
-          </div>
-        </div>
-      </form>
+        <button type="submit" class="btn">Login</button>
+      </form>      
     </div>
+    <script src="js/config.js"></script>
     <script src="js/login.js"></script>
   </body>
 </html>

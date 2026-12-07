@@ -129,10 +129,11 @@ a{
   display: flex;
   flex-direction: column;
   justify-content: center;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
 }
-.restaurant:hover{
+.restaurant:hover {
   cursor: pointer;
-  scale: 1.06;
+  transform: scale(1.06);
   box-shadow: 0 0.1rem 0.9rem 0.15rem var(--primary-color-light);
 }
 .restaurant i{
