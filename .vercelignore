@@ -1,0 +1,10 @@
+server.js
+package.json
+package-lock.json
+render.yaml
+node_modules/
+.env
+.env.example
+.gitignore
+.git
+README.md
