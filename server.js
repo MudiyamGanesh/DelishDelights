@@ -94,12 +94,19 @@ app.post("/register", async (req, res) => {
 
 app.post("/login", async (req, res) => {
   try {
-    const { username, password } = req.body;
-    if (!username || !password) {
+    const rawIdentifier = (req.body.username || req.body.email || "").toString().trim();
+    const password = (req.body.password || "").toString();
+    if (!rawIdentifier || !password) {
       return res.status(400).json({ error: "Username and password are required!" });
     }
 
-    const user = await User.findOne({ username });
+    const escaped = rawIdentifier.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const user = await User.findOne({
+      $or: [
+        { username: new RegExp(`^${escaped}$`, "i") },
+        { email: rawIdentifier.toLowerCase() },
+      ],
+    });
     if (!user) {
       return res.status(401).json({ error: "Invalid username or password!" });
     }
